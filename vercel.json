@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/Akal-Budi-Badge-Demo.html"
+    },
+    {
+      "source": "/connect/Akal-Budi-Badge-Demo.css",
+      "destination": "/Akal-Budi-Badge-Demo.css"
+    },
+    {
+      "source": "/connect/:slug",
+      "destination": "/Akal-Budi-Badge-Demo.html"
+    }
+  ]
+}
